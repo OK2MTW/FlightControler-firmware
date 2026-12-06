@@ -1,0 +1,10 @@
+{
+    "version":  "2026-12-06_0140",
+    "file":  "firmware/FlightControler-2026-12-06_0140.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-2026-12-06_0140.bin",
+    "size":  1244080,
+    "sha256":  "34867f3c81864ee3cd3a0bf33228c0137a89bfc5d176a3ca888ec78afb66a85f",
+    "date":  "2026-12-06T01:43:33+01:00",
+    "notes":  "První vydání: telemetrie (vše co modul měří, bez kolizí s Matek), kompas jen jako informace, instalace aplikace do mobilu (PWA), stahování FW z GitHubu.",
+    "source":  "c9e72e2"
+}
