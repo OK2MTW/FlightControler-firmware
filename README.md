@@ -1,7 +1,13 @@
 # FlightControler - firmware
 
 Hotove balicky firmware pro stabilizator **FlightControler** (ESP32-C3 + GY-86).
-Zdrojovy kod je zatim v neverejnem repozitari.
+
+- **Zdrojovy kod:** <https://github.com/OK2MTW/FlightControler>
+  (posledni balicek odpovida commitu `source` v `latest.json`)
+- **Navody:** <https://github.com/OK2MTW/FlightControler/wiki>
+- **Licence:** GNU GPL v3 nebo novejsi ([LICENSE](LICENSE)), cizi knihovny
+  viz [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+  Bez jakekoli zaruky, provoz na vlastni riziko.
 
 ## Nejnovejsi verze
 
@@ -14,7 +20,7 @@ Zdrojovy kod je zatim v neverejnem repozitari.
 Aplikace FlightControler (web UI modulu, https://192.168.4.1) si nejnovejsi
 verzi stahne sama, kdyz je telefon na internetu, a po pripojeni k WiFi modulu
 nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
-**FW update** -> vybrat soubor -> Nahrat.
+**FC Info** -> Aktualizace firmware ze souboru -> Nahrat.
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
