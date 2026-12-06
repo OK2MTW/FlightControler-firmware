@@ -18,4 +18,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **2026-12-06_0140** - První vydání: telemetrie (vše co modul měří, bez kolizí s Matek), kompas jen jako informace, instalace aplikace do mobilu (PWA), stahování FW z GitHubu.
+Aktualni verze: **1.0.0** - První verze s číslováním 1.2.3 (ETAPA.FUNKCE.OPRAVA). Nové web UI, kalibrace akcelerometru s obrázky letadla a kontrolou měření, oprava vypnuté stabilizace po kalibraci.

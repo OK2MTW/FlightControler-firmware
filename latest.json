@@ -1,10 +1,10 @@
 {
-    "version":  "2026-12-06_0140",
-    "file":  "firmware/FlightControler-2026-12-06_0140.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-2026-12-06_0140.bin",
-    "size":  1244080,
-    "sha256":  "34867f3c81864ee3cd3a0bf33228c0137a89bfc5d176a3ca888ec78afb66a85f",
-    "date":  "2026-12-06T01:43:33+01:00",
-    "notes":  "První vydání: telemetrie (vše co modul měří, bez kolizí s Matek), kompas jen jako informace, instalace aplikace do mobilu (PWA), stahování FW z GitHubu.",
-    "source":  "c9e72e2"
+    "version":  "1.0.0",
+    "file":  "firmware/FlightControler-1.0.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.0.0.bin",
+    "size":  1251824,
+    "sha256":  "b91fa1a269e68ce029000d951891592a35defdda7d2b7e82fe125349db8e42d0",
+    "date":  "2026-12-06T13:21:52+01:00",
+    "notes":  "První verze s číslováním 1.2.3 (ETAPA.FUNKCE.OPRAVA). Nové web UI, kalibrace akcelerometru s obrázky letadla a kontrolou měření, oprava vypnuté stabilizace po kalibraci.",
+    "source":  "8dad46d"
 }
