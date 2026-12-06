@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.0",
-    "file":  "firmware/FlightControler-1.0.0.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.0.0.bin",
-    "size":  1251824,
-    "sha256":  "b91fa1a269e68ce029000d951891592a35defdda7d2b7e82fe125349db8e42d0",
-    "date":  "2026-12-06T13:21:52+01:00",
-    "notes":  "První verze s číslováním 1.2.3 (ETAPA.FUNKCE.OPRAVA). Nové web UI, kalibrace akcelerometru s obrázky letadla a kontrolou měření, oprava vypnuté stabilizace po kalibraci.",
-    "source":  "8dad46d"
+    "version":  "1.1.0",
+    "file":  "firmware/FlightControler-1.1.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.1.0.bin",
+    "size":  1252880,
+    "sha256":  "6f8b587ca3ffb5a9f10401ee2afeadd12a449b513baafcf33e4cb62612113c2d",
+    "date":  "2026-12-06T14:46:49+01:00",
+    "notes":  "Gainy stabilizace v procentech 0-100 % (100 % = nejtvrdší jako CH8, výchozí 40 %), pod slidery fyzikální význam. Nový parametr Max. korekce. Po aktualizaci se nastavení (kromě kalibrací) vrátí na výchozí hodnoty.",
+    "source":  "0fa2c0b"
 }

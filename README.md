@@ -18,4 +18,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.0.0** - První verze s číslováním 1.2.3 (ETAPA.FUNKCE.OPRAVA). Nové web UI, kalibrace akcelerometru s obrázky letadla a kontrolou měření, oprava vypnuté stabilizace po kalibraci.
+Aktualni verze: **1.1.0** - Gainy stabilizace v procentech 0-100 % (100 % = nejtvrdší jako CH8, výchozí 40 %), pod slidery fyzikální význam. Nový parametr Max. korekce. Po aktualizaci se nastavení (kromě kalibrací) vrátí na výchozí hodnoty.
