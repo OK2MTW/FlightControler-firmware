@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.3",
-    "file":  "firmware/FlightControler-1.3.3.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.3.bin",
-    "size":  1263024,
-    "sha256":  "9806dc064f201debbceb63935f54129d6d46878796cbf2f6aa8e06b0c2382ace",
-    "date":  "2026-12-07T14:53:40+01:00",
-    "notes":  "Prejmenovani rezimu: Vypnuto, Vyrovnani, Vyrovnani + smer, CH8 Zachrana (chovani beze zmeny). Telemetrie FM: ARM MAN / STAB / HDG / RESCUE.",
-    "source":  "9c974b7"
+    "version":  "1.3.4",
+    "file":  "firmware/FlightControler-1.3.4.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.4.bin",
+    "size":  1263120,
+    "sha256":  "daa71d346e4e3148f1320a7ba84064e58f4c0dfd6370ffb00217d9df9b426c00",
+    "date":  "2026-12-07T23:09:48+01:00",
+    "notes":  "Telemetrie FM posila rezim stabilizace i v DISARM (DIS MAN/STAB/HDG/RESCUE). Skript ve vysilaci bere rezim z modulu, takze odpovida poradi poloh CH7 nastavenemu v aplikaci.",
+    "source":  "33acb3e"
 }

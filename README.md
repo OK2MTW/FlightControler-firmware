@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.3.3** - Prejmenovani rezimu: Vypnuto, Vyrovnani, Vyrovnani + smer, CH8 Zachrana (chovani beze zmeny). Telemetrie FM: ARM MAN / STAB / HDG / RESCUE.
+Aktualni verze: **1.3.4** - Telemetrie FM posila rezim stabilizace i v DISARM (DIS MAN/STAB/HDG/RESCUE). Skript ve vysilaci bere rezim z modulu, takze odpovida poradi poloh CH7 nastavenemu v aplikaci.
