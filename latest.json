@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.6",
-    "file":  "firmware/FlightControler-1.3.6.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.6.bin",
-    "size":  1268128,
-    "sha256":  "d6d8fd67ad7515a6547550ea4ad6893ade950c5a56e8c58d49ae1820760624ad",
-    "date":  "2026-12-08T00:17:06+01:00",
-    "notes":  "Zachrana CH8: sklon pride je samostatne nastaveni (Stabilizace -\u003e Chovani rezimu, vychozi 3 stupne dolu), aby model s vypnutym motorem kluzal a neztratil vztlak. Obsahuje vse z 1.3.5 (nove chovani rezimu, netestovano v letu).",
-    "source":  "febfa0f"
+    "version":  "1.3.7",
+    "file":  "firmware/FlightControler-1.3.7.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.7.bin",
+    "size":  1268992,
+    "sha256":  "3119c7d641ed693cf7e007bf07edd55940f938a88162b6adf793ae4f82b1232c",
+    "date":  "2026-12-08T00:48:01+01:00",
+    "notes":  "Zachrana CH8: motor je vypnuty, dokud se model srovnava; po srovnani jede podle plynu pilota, nejvys 40 % vykonu (nastavitelne v Stabilizace -\u003e Chovani rezimu, 0 = vzdy vypnuty). Pri ztrate signalu je motor vzdy vypnuty. Netestovano v letu.",
+    "source":  "1b7d0bc"
 }
