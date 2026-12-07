@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.5",
-    "file":  "firmware/FlightControler-1.3.5.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.5.bin",
-    "size":  1267904,
-    "sha256":  "fadf26f67ae5078754fef859447a2478c62a8610b6366c7ef30863edd40fc8e9",
-    "date":  "2026-12-08T00:10:24+01:00",
-    "notes":  "Nove chovani rezimu (netestovano v letu): Zachrana CH8 ignoruje kniply, vypne motor a drzi model vodorovne s pridi mirne dolu. Vyrovnani a Vyrovnani + smer: priorita pilota, plynuly navrat do vodorovne polohy, vyskovka jen tlumi a hlida mez sklonu. Vyrovnani + smer drzi smer. Na Monitoru blok Stabilizace zive. Nastaveni se po aktualizaci nemaze.",
-    "source":  "af4488a"
+    "version":  "1.3.6",
+    "file":  "firmware/FlightControler-1.3.6.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.6.bin",
+    "size":  1268128,
+    "sha256":  "d6d8fd67ad7515a6547550ea4ad6893ade950c5a56e8c58d49ae1820760624ad",
+    "date":  "2026-12-08T00:17:06+01:00",
+    "notes":  "Zachrana CH8: sklon pride je samostatne nastaveni (Stabilizace -\u003e Chovani rezimu, vychozi 3 stupne dolu), aby model s vypnutym motorem kluzal a neztratil vztlak. Obsahuje vse z 1.3.5 (nove chovani rezimu, netestovano v letu).",
+    "source":  "febfa0f"
 }

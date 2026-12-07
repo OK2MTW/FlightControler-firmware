@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.3.5** - Nove chovani rezimu (netestovano v letu): Zachrana CH8 ignoruje kniply, vypne motor a drzi model vodorovne s pridi mirne dolu. Vyrovnani a Vyrovnani + smer: priorita pilota, plynuly navrat do vodorovne polohy, vyskovka jen tlumi a hlida mez sklonu. Vyrovnani + smer drzi smer. Na Monitoru blok Stabilizace zive. Nastaveni se po aktualizaci nemaze.
+Aktualni verze: **1.3.6** - Zachrana CH8: sklon pride je samostatne nastaveni (Stabilizace -> Chovani rezimu, vychozi 3 stupne dolu), aby model s vypnutym motorem kluzal a neztratil vztlak. Obsahuje vse z 1.3.5 (nove chovani rezimu, netestovano v letu).
