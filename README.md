@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.3.1** - Kalibrace: samostatne Ulozit stredy a Overit stredy (neutraly) se zivou odchylkou kniplu, bez cele kalibrace gimbalu. Netestovano na HW.
+Aktualni verze: **1.3.2** - Aplikace se spusti i bez modulu (oprava ukladani do telefonu), FC Info vysvetluje nahrani FW z GitHubu, stredy overene po kalibraci gimbalu, proudovy senzor a kapacita baterie pro telemetrii z Mateku. Netestovano na HW.

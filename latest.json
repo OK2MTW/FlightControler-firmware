@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.1",
-    "file":  "firmware/FlightControler-1.3.1.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.1.bin",
-    "size":  1261552,
-    "sha256":  "21649ca4b8f0cec2dcf9fb0788ad3ab5994dc1d36ccbdedb402057b7ff3dbf2a",
-    "date":  "2026-12-07T13:10:26+01:00",
-    "notes":  "Kalibrace: samostatne Ulozit stredy a Overit stredy (neutraly) se zivou odchylkou kniplu, bez cele kalibrace gimbalu. Netestovano na HW.",
-    "source":  "48c7e70"
+    "version":  "1.3.2",
+    "file":  "firmware/FlightControler-1.3.2.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.2.bin",
+    "size":  1262992,
+    "sha256":  "f370b068cf7fb3a6a39f79758265a095d53a483e0519048b13d504dd10344f56",
+    "date":  "2026-12-07T14:07:24+01:00",
+    "notes":  "Aplikace se spusti i bez modulu (oprava ukladani do telefonu), FC Info vysvetluje nahrani FW z GitHubu, stredy overene po kalibraci gimbalu, proudovy senzor a kapacita baterie pro telemetrii z Mateku. Netestovano na HW.",
+    "source":  "7b8caf4"
 }
