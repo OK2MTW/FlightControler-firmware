@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.0",
-    "file":  "firmware/FlightControler-1.1.0.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.1.0.bin",
-    "size":  1252880,
-    "sha256":  "6f8b587ca3ffb5a9f10401ee2afeadd12a449b513baafcf33e4cb62612113c2d",
-    "date":  "2026-12-06T14:46:49+01:00",
-    "notes":  "Gainy stabilizace v procentech 0-100 % (100 % = nejtvrdší jako CH8, výchozí 40 %), pod slidery fyzikální význam. Nový parametr Max. korekce. Po aktualizaci se nastavení (kromě kalibrací) vrátí na výchozí hodnoty.",
-    "source":  "0fa2c0b"
+    "version":  "1.2.0",
+    "file":  "firmware/FlightControler-1.2.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.2.0.bin",
+    "size":  1255824,
+    "sha256":  "612caf4f4a1b5be2027c8c282d6157539599b5222eb6168970322afb7c57afff",
+    "date":  "2026-12-07T03:45:17+01:00",
+    "notes":  "Ztrata signalu: modul vzdy stabilizuje (kniply na stred, plna stabilizace bez ohledu na CH7/CH8, motor vypnut). Failsafe je nove volitelny rizeny sestup navic. Novy stav \u0027Bez signalu - stabilizace\u0027. Detekce dosednuti zatim jen hlasi (netestovano).",
+    "source":  "56385ea"
 }

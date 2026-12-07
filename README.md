@@ -3,7 +3,7 @@
 Hotove balicky firmware pro stabilizator **FlightControler** (ESP32-C3 + GY-86).
 
 - **Zdrojovy kod:** <https://github.com/OK2MTW/FlightControler>
-  (posledni balicek odpovida commitu `source` v `latest.json`)
+  (posledni balicek odpovida commitu source v latest.json)
 - **Navody:** <https://github.com/OK2MTW/FlightControler/wiki>
 - **Licence:** GNU GPL v3 nebo novejsi ([LICENSE](LICENSE)), cizi knihovny
   viz [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.1.0** - Gainy stabilizace v procentech 0-100 % (100 % = nejtvrdší jako CH8, výchozí 40 %), pod slidery fyzikální význam. Nový parametr Max. korekce. Po aktualizaci se nastavení (kromě kalibrací) vrátí na výchozí hodnoty.
+Aktualni verze: **1.2.0** - Ztrata signalu: modul vzdy stabilizuje (kniply na stred, plna stabilizace bez ohledu na CH7/CH8, motor vypnut). Failsafe je nove volitelny rizeny sestup navic. Novy stav 'Bez signalu - stabilizace'. Detekce dosednuti zatim jen hlasi (netestovano).
