@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.4",
-    "file":  "firmware/FlightControler-1.3.4.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.4.bin",
-    "size":  1263120,
-    "sha256":  "daa71d346e4e3148f1320a7ba84064e58f4c0dfd6370ffb00217d9df9b426c00",
-    "date":  "2026-12-07T23:09:48+01:00",
-    "notes":  "Telemetrie FM posila rezim stabilizace i v DISARM (DIS MAN/STAB/HDG/RESCUE). Skript ve vysilaci bere rezim z modulu, takze odpovida poradi poloh CH7 nastavenemu v aplikaci.",
-    "source":  "33acb3e"
+    "version":  "1.3.5",
+    "file":  "firmware/FlightControler-1.3.5.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.5.bin",
+    "size":  1267904,
+    "sha256":  "fadf26f67ae5078754fef859447a2478c62a8610b6366c7ef30863edd40fc8e9",
+    "date":  "2026-12-08T00:10:24+01:00",
+    "notes":  "Nove chovani rezimu (netestovano v letu): Zachrana CH8 ignoruje kniply, vypne motor a drzi model vodorovne s pridi mirne dolu. Vyrovnani a Vyrovnani + smer: priorita pilota, plynuly navrat do vodorovne polohy, vyskovka jen tlumi a hlida mez sklonu. Vyrovnani + smer drzi smer. Na Monitoru blok Stabilizace zive. Nastaveni se po aktualizaci nemaze.",
+    "source":  "af4488a"
 }

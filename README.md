@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.3.4** - Telemetrie FM posila rezim stabilizace i v DISARM (DIS MAN/STAB/HDG/RESCUE). Skript ve vysilaci bere rezim z modulu, takze odpovida poradi poloh CH7 nastavenemu v aplikaci.
+Aktualni verze: **1.3.5** - Nove chovani rezimu (netestovano v letu): Zachrana CH8 ignoruje kniply, vypne motor a drzi model vodorovne s pridi mirne dolu. Vyrovnani a Vyrovnani + smer: priorita pilota, plynuly navrat do vodorovne polohy, vyskovka jen tlumi a hlida mez sklonu. Vyrovnani + smer drzi smer. Na Monitoru blok Stabilizace zive. Nastaveni se po aktualizaci nemaze.
