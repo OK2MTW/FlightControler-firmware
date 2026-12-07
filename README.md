@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.2.0** - Ztrata signalu: modul vzdy stabilizuje (kniply na stred, plna stabilizace bez ohledu na CH7/CH8, motor vypnut). Failsafe je nove volitelny rizeny sestup navic. Novy stav 'Bez signalu - stabilizace'. Detekce dosednuti zatim jen hlasi (netestovano).
+Aktualni verze: **1.3.0** - FW 1.3.0: ARM/DISARM motoru prepinacem (vychozi CH5, ELRS AUX1), vlastni neutraly v kalibraci gimbalu a jejich kontrola v selfchecku, stav do telemetrie FM (NO SC/DISARM/ARM ...), minimum gainu 10 %, pri ztrate signalu gainy aspon 30 % a kniply na neutraly. OPRAVA CHYBY z 1.2.0: rizeny sestup nechaval motor az 40 % plynu az 10 s - motor je pri ztrate signalu nyni vzdy hned vypnuty. Po aktualizaci: nastaveni se vrati na vychozi, kalibrace zustane, ale pred ARM je potreba znovu kalibrace gimbalu a selfcheck. Na HW netestovano.
