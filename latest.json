@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.7",
-    "file":  "firmware/FlightControler-1.3.7.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.3.7.bin",
-    "size":  1268992,
-    "sha256":  "3119c7d641ed693cf7e007bf07edd55940f938a88162b6adf793ae4f82b1232c",
-    "date":  "2026-12-08T00:48:01+01:00",
-    "notes":  "Zachrana CH8: motor je vypnuty, dokud se model srovnava; po srovnani jede podle plynu pilota, nejvys 40 % vykonu (nastavitelne v Stabilizace -\u003e Chovani rezimu, 0 = vzdy vypnuty). Pri ztrate signalu je motor vzdy vypnuty. Netestovano v letu.",
-    "source":  "1b7d0bc"
+    "version":  "1.4.0",
+    "file":  "firmware/FlightControler-1.4.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.4.0.bin",
+    "size":  1277600,
+    "sha256":  "89aab89b7742cb18c4ef90c9a1edc0438abf1cde7442000276564176aa225a4d",
+    "date":  "2026-12-08T02:24:02+01:00",
+    "notes":  "Auto Trim na CH9 (za letu najde korekci neutralu, bez motoru i s motorem, netestovano v letu); selfcheck jen z aplikace; vyska se nuluje po zapnuti a pri kazdem ARM",
+    "source":  "7cf2494"
 }

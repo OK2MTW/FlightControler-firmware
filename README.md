@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.3.7** - Zachrana CH8: motor je vypnuty, dokud se model srovnava; po srovnani jede podle plynu pilota, nejvys 40 % vykonu (nastavitelne v Stabilizace -> Chovani rezimu, 0 = vzdy vypnuty). Pri ztrate signalu je motor vzdy vypnuty. Netestovano v letu.
+Aktualni verze: **1.4.0** - Auto Trim na CH9 (za letu najde korekci neutralu, bez motoru i s motorem, netestovano v letu); selfcheck jen z aplikace; vyska se nuluje po zapnuti a pri kazdem ARM
