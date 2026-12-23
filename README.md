@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.7.1** - Odhad polohy i pro vetron hozeny z ruky bez motoru a bez ARM: hod spusti letovou fazi, rychla oprava akcelerometrem jen na zemi v klidu. Ostatni chovani jako 1.7.0 (odhad odolny proti zrychleni). Netestovano v letu.
+Aktualni verze: **1.8.0** - Stabilizace od hodu po pristani: drzeni smeru jen za letu, asistence startu, gyro 2000 dps, rychle srovnani po akrobacii, bezpecne chovani pri vypadku senzoru, setrne vybirani strmhlaveho letu. NETESTOVANO v letu - nejdriv test na stole bez vrtule.

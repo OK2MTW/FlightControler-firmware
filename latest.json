@@ -1,10 +1,10 @@
 {
-    "version":  "1.7.1",
-    "file":  "firmware/FlightControler-1.7.1.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.7.1.bin",
-    "size":  1285184,
-    "sha256":  "18e465bb0ca7c1311d33725efc813ff8a8ea896e57c7885e50ab54d8924a0cd3",
-    "date":  "2026-12-23T03:09:27+01:00",
-    "notes":  "Odhad polohy i pro vetron hozeny z ruky bez motoru a bez ARM: hod spusti letovou fazi, rychla oprava akcelerometrem jen na zemi v klidu. Ostatni chovani jako 1.7.0 (odhad odolny proti zrychleni). Netestovano v letu.",
-    "source":  "c33e74d"
+    "version":  "1.8.0",
+    "file":  "firmware/FlightControler-1.8.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.8.0.bin",
+    "size":  1289840,
+    "sha256":  "91c285e55bf053705f8ed3a61fce90920be7f2b0c414e93f5923baf7464d0e29",
+    "date":  "2026-12-23T18:55:44+01:00",
+    "notes":  "Stabilizace od hodu po pristani: drzeni smeru jen za letu, asistence startu, gyro 2000 dps, rychle srovnani po akrobacii, bezpecne chovani pri vypadku senzoru, setrne vybirani strmhlaveho letu. NETESTOVANO v letu - nejdriv test na stole bez vrtule.",
+    "source":  "da28704"
 }
