@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.5.0** - USB most k Mateku: nahrání FW a čtení čísla modulu do Mateku se zavaděčem FCBL v2 přes USB modulu ESP (tools/matekfw.py). Netestováno.
+Aktualni verze: **1.6.0** - Rozpoznání převodníku: web UI (Live stav → Převodník) ukazuje, jestli je připojen původní Matek, nebo vlastní FW (CRSF-PWM Stabilizer, FC IO) s verzí a číslem modulu.

@@ -1,10 +1,10 @@
 {
-    "version":  "1.5.0",
-    "file":  "firmware/FlightControler-1.5.0.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.5.0.bin",
-    "size":  1278592,
-    "sha256":  "c36fa5245ffad0662898783d11ca43ddd78bd9c3b42b1fb9dab1bc26b3037448",
-    "date":  "2026-12-23T01:35:45+01:00",
-    "notes":  "USB most k Mateku: nahrání FW a čtení čísla modulu do Mateku se zavaděčem FCBL v2 přes USB modulu ESP (tools/matekfw.py). Netestováno.",
-    "source":  "e17d98b"
+    "version":  "1.6.0",
+    "file":  "firmware/FlightControler-1.6.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.6.0.bin",
+    "size":  1280416,
+    "sha256":  "a86aca835c0a020373be9c2467764819dd28ace8ef32a9799378b3c092e9637c",
+    "date":  "2026-12-23T01:58:19+01:00",
+    "notes":  "Rozpoznání převodníku: web UI (Live stav → Převodník) ukazuje, jestli je připojen původní Matek, nebo vlastní FW (CRSF-PWM Stabilizer, FC IO) s verzí a číslem modulu.",
+    "source":  "9bf5a9e"
 }
