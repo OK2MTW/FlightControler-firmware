@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.6.0** - Rozpoznání převodníku: web UI (Live stav → Převodník) ukazuje, jestli je připojen původní Matek, nebo vlastní FW (CRSF-PWM Stabilizer, FC IO) s verzí a číslem modulu.
+Aktualni verze: **1.7.0** - Oprava po prvním letu: odhad polohy odolný proti zrychlení. Při hodu a rozletu už stabilizace nebere zrychlení vpřed jako zvednutou příď (dříve tlačila výškovku dolů). Správně i v zatáčce. Před letem otestovat na stole podle protokolu.
