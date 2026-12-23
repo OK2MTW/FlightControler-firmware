@@ -1,10 +1,10 @@
 {
-    "version":  "1.7.0",
-    "file":  "firmware/FlightControler-1.7.0.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.7.0.bin",
-    "size":  1285168,
-    "sha256":  "e4cf9bffb4e8a8b77c9494f7507d0a415ad8a5fa2ba3d33681f9f90a73612894",
-    "date":  "2026-12-23T02:22:08+01:00",
-    "notes":  "Oprava po prvním letu: odhad polohy odolný proti zrychlení. Při hodu a rozletu už stabilizace nebere zrychlení vpřed jako zvednutou příď (dříve tlačila výškovku dolů). Správně i v zatáčce. Před letem otestovat na stole podle protokolu.",
-    "source":  "f6829ce"
+    "version":  "1.7.1",
+    "file":  "firmware/FlightControler-1.7.1.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.7.1.bin",
+    "size":  1285184,
+    "sha256":  "18e465bb0ca7c1311d33725efc813ff8a8ea896e57c7885e50ab54d8924a0cd3",
+    "date":  "2026-12-23T03:09:27+01:00",
+    "notes":  "Odhad polohy i pro vetron hozeny z ruky bez motoru a bez ARM: hod spusti letovou fazi, rychla oprava akcelerometrem jen na zemi v klidu. Ostatni chovani jako 1.7.0 (odhad odolny proti zrychleni). Netestovano v letu.",
+    "source":  "c33e74d"
 }

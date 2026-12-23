@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.7.0** - Oprava po prvním letu: odhad polohy odolný proti zrychlení. Při hodu a rozletu už stabilizace nebere zrychlení vpřed jako zvednutou příď (dříve tlačila výškovku dolů). Správně i v zatáčce. Před letem otestovat na stole podle protokolu.
+Aktualni verze: **1.7.1** - Odhad polohy i pro vetron hozeny z ruky bez motoru a bez ARM: hod spusti letovou fazi, rychla oprava akcelerometrem jen na zemi v klidu. Ostatni chovani jako 1.7.0 (odhad odolny proti zrychleni). Netestovano v letu.
