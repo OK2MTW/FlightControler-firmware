@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.8.0** - Stabilizace od hodu po pristani: drzeni smeru jen za letu, asistence startu, gyro 2000 dps, rychle srovnani po akrobacii, bezpecne chovani pri vypadku senzoru, setrne vybirani strmhlaveho letu. NETESTOVANO v letu - nejdriv test na stole bez vrtule.
+Aktualni verze: **1.8.1** - Oprava vytizeni: ve verzi 1.8.0 se vypocet nevesel do 2 ms a smycka bezela pomaleji. Ted plnych 500 Hz, funkce stejne jako 1.8.0. Verzi 1.8.0 nepouzivejte. Netestovano v letu.
