@@ -24,4 +24,4 @@ nabidne jeji nahrani. Rucne: stahnout .bin a v aplikaci zalozka
 
 Balicek je jen aplikace (OTA), ne kompletni obraz pro USB.
 
-Aktualni verze: **1.4.0** - Auto Trim na CH9 (za letu najde korekci neutralu, bez motoru i s motorem, netestovano v letu); selfcheck jen z aplikace; vyska se nuluje po zapnuti a pri kazdem ARM
+Aktualni verze: **1.5.0** - USB most k Mateku: nahrání FW a čtení čísla modulu do Mateku se zavaděčem FCBL v2 přes USB modulu ESP (tools/matekfw.py). Netestováno.

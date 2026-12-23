@@ -1,10 +1,10 @@
 {
-    "version":  "1.4.0",
-    "file":  "firmware/FlightControler-1.4.0.bin",
-    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.4.0.bin",
-    "size":  1277600,
-    "sha256":  "89aab89b7742cb18c4ef90c9a1edc0438abf1cde7442000276564176aa225a4d",
-    "date":  "2026-12-08T02:24:02+01:00",
-    "notes":  "Auto Trim na CH9 (za letu najde korekci neutralu, bez motoru i s motorem, netestovano v letu); selfcheck jen z aplikace; vyska se nuluje po zapnuti a pri kazdem ARM",
-    "source":  "7cf2494"
+    "version":  "1.5.0",
+    "file":  "firmware/FlightControler-1.5.0.bin",
+    "url":  "https://raw.githubusercontent.com/OK2MTW/FlightControler-firmware/main/firmware/FlightControler-1.5.0.bin",
+    "size":  1278592,
+    "sha256":  "c36fa5245ffad0662898783d11ca43ddd78bd9c3b42b1fb9dab1bc26b3037448",
+    "date":  "2026-12-23T01:35:45+01:00",
+    "notes":  "USB most k Mateku: nahrání FW a čtení čísla modulu do Mateku se zavaděčem FCBL v2 přes USB modulu ESP (tools/matekfw.py). Netestováno.",
+    "source":  "e17d98b"
 }
